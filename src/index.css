@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #202534;
+    color: #3b4255;
+    font-family: 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+/* Genshin-inspired ambient starlit backdrop */
+.genshin-bg {
+  background-color: #222838;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(76, 194, 241, 0.14), transparent 36%),
+    radial-gradient(circle at 85% 22%, rgba(211, 188, 142, 0.14), transparent 40%),
+    radial-gradient(circle at 50% 95%, rgba(162, 86, 225, 0.12), transparent 45%),
+    linear-gradient(180deg, #272e40 0%, #1d2230 100%);
+}
+
+/* Classic Genshin parchment card surface */
+.parchment-card {
+  background: linear-gradient(180deg, #f4efe4 0%, #ece5d8 100%);
+  border: 1.5px solid rgba(211, 188, 142, 0.78);
+  box-shadow:
+    0 6px 22px rgba(15, 19, 30, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+/* Deep slate Genshin UI panel */
+.slate-panel {
+  background: linear-gradient(180deg, rgba(59, 66, 85, 0.94) 0%, rgba(42, 48, 64, 0.96) 100%);
+  border: 1.5px solid rgba(211, 188, 142, 0.45);
+  box-shadow: 0 8px 28px rgba(10, 14, 24, 0.35);
+}
+
+/* Classic Genshin cream-gold button */
+.genshin-btn-cream {
+  background: linear-gradient(180deg, #f7f3e9 0%, #eae1cf 100%);
+  color: #3b4255;
+  border: 1.5px solid #d3bc8e;
+  box-shadow:
+    0 3px 10px rgba(18, 22, 34, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.15s ease;
+}
+
+.genshin-btn-cream:hover:not(:disabled) {
+  filter: brightness(1.03);
+  box-shadow:
+    0 4px 16px rgba(211, 188, 142, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.genshin-btn-cream:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.genshin-btn-gold {
+  background: linear-gradient(180deg, #f4d68c 0%, #d8ad56 100%);
+  color: #2c2415;
+  border: 1.5px solid #ffebb8;
+  box-shadow:
+    0 4px 18px rgba(255, 177, 63, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.15s ease;
+}
+
+.genshin-btn-gold:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.genshin-btn-gold:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Safe area helpers for mobile PWA */
+.pt-safe {
+  padding-top: max(env(safe-area-inset-top, 0px), 0.5rem);
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 0.5rem);
+}
+
+/* Subtle horizontal shimmer */
+@keyframes goldShimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.animate-gold-shimmer {
+  background-size: 200% auto;
+  animation: goldShimmer 3.2s linear infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(30, 35, 49, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(211, 188, 142, 0.45);
+  border-radius: 9999px;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "提瓦特每日委托 · 冒险家协会",
+  "short_name": "提瓦特委托",
+  "description": "仿《原神》每日委托打卡、探索派遣番茄钟与祈愿抽卡写真图鉴应用",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#202534",
+  "theme_color": "#3B4255",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
